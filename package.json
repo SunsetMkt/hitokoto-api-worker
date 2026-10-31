@@ -1,6 +1,6 @@
 {
   "name": "hitokoto-api-worker",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Cloudflare Workers implementation of Hitokoto API",
   "scripts": {
     "dev": "wrangler dev",
@@ -29,13 +29,13 @@
   },
   "homepage": "https://github.com/SunsetMkt/hitokoto-api-worker#readme",
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20260507.1",
-    "npm-check-updates": "^22.1.1",
-    "prettier": "^3.8.3",
-    "typescript": "^6.0.3",
-    "wrangler": "^4.88.0"
+    "@cloudflare/workers-types": "^5.20261031.1",
+    "npm-check-updates": "^23.1.1",
+    "prettier": "^3.9.10",
+    "typescript": "^7.0.2",
+    "wrangler": "^4.156.0"
   },
   "dependencies": {
-    "msgpackr": "^2.0.1"
+    "msgpackr": "^2.1.3"
   }
 }
