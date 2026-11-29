@@ -222,7 +222,7 @@ function handleHitokoto(url: URL): Response {
   const select = params.get("select") ?? ".hitokoto";
 
   // Parse callback parameter
-  const callback = params.get("callback");
+  const callback = params.get("callback") ?? undefined;
 
   // Pick a random sentence
   const sentence = pickSentence(categories, minLength, maxLength);
